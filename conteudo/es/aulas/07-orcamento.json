@@ -282,7 +282,7 @@
       "tipo": "pratica",
       "titulo": "Práctica",
       "sub": "El presupuesto de Horizonte para practicar, el tuyo para valer y la conversación con el dueño para ensayar.",
-      "fonte": "Pieza del laboratorio: <a href=\"https://linnoff88-dev.github.io/ de la Hora (F11, sin línea de base)</a>. Valores en reales: ficticios, de esta clase.",
+      "fonte": "Pieza del laboratorio: <a href=\"https://linnoff88-dev.github.io/arckhe-gestao-ia-recursos-v72/ de la Hora (F11, sin línea de base)</a>. Valores en reales: ficticios, de esta clase.",
       "exercicios": [
         {
           "id": "e1",
@@ -397,17 +397,17 @@
       "links": [
         {
           "t": "Laboratorio Horizonte: el panel que empezó junto con el agente (F11, empresa ficticia de estudio)",
-          "href": "https://linnoff88-dev.github.io/
+          "href": "https://linnoff88-dev.github.io/arckhe-gestao-ia-recursos-v72/
           "icone": "grafico"
         },
         {
           "t": "Gestión de IA: el plan del curso (módulo 9, costos y ROI)",
-          "href": "https://linnoff88-dev.github.io/
+          "href": "https://linnoff88-dev.github.io/arckhe-gestao-ia-recursos-v72/
           "icone": "lista"
         },
         {
           "t": "Gestoria: administrar una operación híbrida de punta a punta",
-          "href": "https://linnoff88-dev.github.io/
+          "href": "https://linnoff88-dev.github.io/arckhe-gestao-ia-recursos-v72/
           "icone": "camadas"
         }
       ]

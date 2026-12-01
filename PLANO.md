@@ -4,7 +4,7 @@ Curso G4 da **Formaçêo Gestêo de IA 2027** (área https://eventos.ARCKHÉ.pro
 
 **Aluno:** gestor de área, dono de PME, líder de operações. Nêo programa: administra os recursos que os agentes consomem.
 **Pergunta do curso (área §06):** nêo é "quanto custa uma chamada?", é **"quanto custa produzir o resultado?"**.
-**Caso condutor:** Horizonte Distribuidora (`https://linnoff88-dev.github.io/ empresa fictícia de estudo). O aluno é a **Patrícia Lima, gerente comercial**, responsável pela **Hora** (agente de vendas no WhatsApp). Colegas: Juliana (atendimento), Rafael (TI terceirizada), Carlos (dono).
+**Caso condutor:** Horizonte Distribuidora (`https://linnoff88-dev.github.io/arckhe-gestao-ia-recursos-v72/ empresa fictícia de estudo). O aluno é a **Patrícia Lima, gerente comercial**, responsável pela **Hora** (agente de vendas no WhatsApp). Colegas: Juliana (atendimento), Rafael (TI terceirizada), Carlos (dono).
 **Falhas do lab como problemas de gestêo:** F9 (assistente de e-mail que envia e apaga sem aprovaçêo → acesso mínimo, aula 4), F12 (IA na sombra → inventário, aula 5), F10 (resumo de atendimento num serviço gratuito sem contrato → fornecedor, aulas 5 e 6), F11 (painel sem linha de base → ROI com incerteza, aula 7), F6 (ordem escondida → erro crítico na comparaçêo de modelos, aula 2).
 **Prática dupla:** e1 na Horizonte (treino), e2 no processo do próprio aluno (para valer).
 

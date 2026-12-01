@@ -77,7 +77,7 @@
       "tipo": "pratica",
       "titulo": "Prática",
       "sub": "O plano do fornecedor do modelo da Hora para treinar; o de um fornecedor seu para valer.",
-      "fonte": "Peças do laboratório: <a href=\"https://linnoff88-dev.github.io/ da Hora</a> e <a href=\"https://linnoff88-dev.github.io/ de atendimento (F10)</a>.",
+      "fonte": "Peças do laboratório: <a href=\"https://linnoff88-dev.github.io/arckhe-gestao-ia-recursos-v72/ da Hora</a> e <a href=\"https://linnoff88-dev.github.io/arckhe-gestao-ia-recursos-v72/ de atendimento (F10)</a>.",
       "exercicios": [
         {"id": "e1", "titulo": "1 · O plano da Hora", "min": "30 min",
          "texto": "Preencha o plano de saída do fornecedor do modelo da Hora com o modelo, usando as peças das aulas 2 a 4 como \"o que é nosso\". Depois escreva uma linha extra para o serviço do resumo diário: qual gatilho já disparou e qual é o primeiro passo da troca. Rode o prompt e responda a cada ponto.",
@@ -124,9 +124,9 @@
       "tipo": "links",
       "titulo": "Para ir além",
       "links": [
-        {"t": "Laboratório Horizonte: o resumo de atendimento num serviço gratuito (F10, empresa fictícia de estudo)", "href": "https://linnoff88-dev.github.io/ "icone": "nuvem"},
+        {"t": "Laboratório Horizonte: o resumo de atendimento num serviço gratuito (F10, empresa fictícia de estudo)", "href": "https://linnoff88-dev.github.io/arckhe-gestao-ia-recursos-v72/ "icone": "nuvem"},
         {"t": "Área Gestêo de IA: os nove objetos de gestêo do gerente de 2027", "href": "https://eventos.ARCKHÉ.pro/gestao-ia/", "icone": "alvo"},
-        {"t": "Profissional 2030 Base: o fornecedor e para onde o dado pode ir", "href": "https://linnoff88-dev.github.io/ "icone": "escudo"}
+        {"t": "Profissional 2030 Base: o fornecedor e para onde o dado pode ir", "href": "https://linnoff88-dev.github.io/arckhe-gestao-ia-recursos-v72/ "icone": "escudo"}
       ]
     }
   ]

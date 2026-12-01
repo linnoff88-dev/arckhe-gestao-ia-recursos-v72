@@ -179,7 +179,7 @@
       "tipo": "pratica",
       "titulo": "Practice",
       "sub": "Hora's contracts and the F9 fix for practice; a tool of your own for real.",
-      "fonte": "Lab pieces: <a href=\"https://linnoff88-dev.github.io/ assistant (F9)</a> and <a href=\"https://linnoff88-dev.github.io/ configuration</a>.",
+      "fonte": "Lab pieces: <a href=\"https://linnoff88-dev.github.io/arckhe-gestao-ia-recursos-v72/ assistant (F9)</a> and <a href=\"https://linnoff88-dev.github.io/arckhe-gestao-ia-recursos-v72/ configuration</a>.",
       "exercicios": [
         {
           "id": "e1",
@@ -287,17 +287,17 @@
       "links": [
         {
           "t": "Horizonte Lab: the email assistant (F9, fictional study company)",
-          "href": "https://linnoff88-dev.github.io/
+          "href": "https://linnoff88-dev.github.io/arckhe-gestao-ia-recursos-v72/
           "icone": "enviar"
         },
         {
           "t": "Super-Agents in practice: least privilege and its own identity",
-          "href": "https://linnoff88-dev.github.io/
+          "href": "https://linnoff88-dev.github.io/arckhe-gestao-ia-recursos-v72/
           "icone": "escudo"
         },
         {
           "t": "AI Management: the course plan (module 5, tools and integrations)",
-          "href": "https://linnoff88-dev.github.io/
+          "href": "https://linnoff88-dev.github.io/arckhe-gestao-ia-recursos-v72/
           "icone": "lista"
         }
       ]

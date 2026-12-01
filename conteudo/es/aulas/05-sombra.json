@@ -162,7 +162,7 @@
       "tipo": "pratica",
       "titulo": "Práctica",
       "sub": "El inventario de Horizonte para practicar; el de tu equipo para que valga.",
-      "fonte": "Piezas del laboratorio: <a href=\"https://linnoff88-dev.github.io/ de TI y encuesta interna (F12)</a> y <a href=\"https://linnoff88-dev.github.io/ de atención (F10)</a>.",
+      "fonte": "Piezas del laboratorio: <a href=\"https://linnoff88-dev.github.io/arckhe-gestao-ia-recursos-v72/ de TI y encuesta interna (F12)</a> y <a href=\"https://linnoff88-dev.github.io/arckhe-gestao-ia-recursos-v72/ de atención (F10)</a>.",
       "exercicios": [
         {
           "id": "e1",
@@ -260,17 +260,17 @@
       "links": [
         {
           "t": "Laboratorio Horizonte: inventario de TI y encuesta interna (F12, empresa ficticia de estudio)",
-          "href": "https://linnoff88-dev.github.io/
+          "href": "https://linnoff88-dev.github.io/arckhe-gestao-ia-recursos-v72/
           "icone": "lista"
         },
         {
           "t": "Laboratorio Horizonte: el resumen de atención (F10)",
-          "href": "https://linnoff88-dev.github.io/
+          "href": "https://linnoff88-dev.github.io/arckhe-gestao-ia-recursos-v72/
           "icone": "nuvem"
         },
         {
           "t": "Profissional 2030 Base: confiar en lo que construye la IA (LGPD y a dónde va el dato)",
-          "href": "https://linnoff88-dev.github.io/
+          "href": "https://linnoff88-dev.github.io/arckhe-gestao-ia-recursos-v72/
           "icone": "escudo"
         }
       ]

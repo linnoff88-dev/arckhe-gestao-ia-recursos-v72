@@ -197,7 +197,7 @@
       "tipo": "pratica",
       "titulo": "Practice",
       "sub": "Hora's math to practice on; your own process's math for real.",
-      "fonte": "Lab volume: <a href=\"https://linnoff88-dev.github.io/ dashboard</a> (about 900 conversations and 170 orders per week in October). Amounts in reais: fictional, from this lesson.",
+      "fonte": "Lab volume: <a href=\"https://linnoff88-dev.github.io/arckhe-gestao-ia-recursos-v72/ dashboard</a> (about 900 conversations and 170 orders per week in October). Amounts in reais: fictional, from this lesson.",
       "exercicios": [
         {
           "id": "e1",
@@ -306,7 +306,7 @@
       "links": [
         {
           "t": "Horizonte Lab: Hora's dashboard (fictional study company)",
-          "href": "https://linnoff88-dev.github.io/
+          "href": "https://linnoff88-dev.github.io/arckhe-gestao-ia-recursos-v72/
           "icone": "grafico"
         },
         {
@@ -316,7 +316,7 @@
         },
         {
           "t": "AI Management: the course plan, with the method and the indicators",
-          "href": "https://linnoff88-dev.github.io/
+          "href": "https://linnoff88-dev.github.io/arckhe-gestao-ia-recursos-v72/
           "icone": "lista"
         }
       ]

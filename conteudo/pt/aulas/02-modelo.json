@@ -73,7 +73,7 @@
       "tipo": "pratica",
       "titulo": "Prática",
       "sub": "O parecer da Hora treina a leitura dos casos; o seu decide uma configuraçêo de verdade.",
-      "fonte": "Conversas de origem: <a href=\"https://linnoff88-dev.github.io/ de WhatsApp do laboratório</a> (c-201 a c-203). Resultados dos 20 casos: fictícios, desta aula.",
+      "fonte": "Conversas de origem: <a href=\"https://linnoff88-dev.github.io/arckhe-gestao-ia-recursos-v72/ de WhatsApp do laboratório</a> (c-201 a c-203). Resultados dos 20 casos: fictícios, desta aula.",
       "exercicios": [
         {"id": "e1", "titulo": "1 · O parecer da Hora", "min": "25 min",
          "texto": "Leia as conversas c-201, c-202 e c-203 do laboratório e escreva, para cada uma, a categoria e a resposta certa (elas entram entre os 20 casos). Depois preencha o parecer com os resultados de A e B do passo 3 e a conta da aula 1. Rode o prompt de contestaçêo e responda a cada ponto em uma linha.",
@@ -124,9 +124,9 @@
       "tipo": "links",
       "titulo": "Para ir além",
       "links": [
-        {"t": "Laboratório Horizonte: as conversas da Hora (empresa fictícia de estudo)", "href": "https://linnoff88-dev.github.io/ "icone": "chat"},
-        {"t": "Copilot + Agentes para Empresas: conector, fluxo, automaçêo de tela ou agente", "href": "https://linnoff88-dev.github.io/ "icone": "camadas"},
-        {"t": "Gestêo de IA: o plano do curso (módulo 3, contratar modelos)", "href": "https://linnoff88-dev.github.io/ "icone": "lista"}
+        {"t": "Laboratório Horizonte: as conversas da Hora (empresa fictícia de estudo)", "href": "https://linnoff88-dev.github.io/arckhe-gestao-ia-recursos-v72/ "icone": "chat"},
+        {"t": "Copilot + Agentes para Empresas: conector, fluxo, automaçêo de tela ou agente", "href": "https://linnoff88-dev.github.io/arckhe-gestao-ia-recursos-v72/ "icone": "camadas"},
+        {"t": "Gestêo de IA: o plano do curso (módulo 3, contratar modelos)", "href": "https://linnoff88-dev.github.io/arckhe-gestao-ia-recursos-v72/ "icone": "lista"}
       ]
     }
   ]

@@ -111,7 +111,7 @@
       "tipo": "pratica",
       "titulo": "Prática",
       "sub": "O orçamento da Horizonte para treinar, o seu para valer e a conversa com o dono para ensaiar.",
-      "fonte": "Peça do laboratório: <a href=\"https://linnoff88-dev.github.io/ da Hora (F11, sem linha de base)</a>. Valores em reais: fictícios, desta aula.",
+      "fonte": "Peça do laboratório: <a href=\"https://linnoff88-dev.github.io/arckhe-gestao-ia-recursos-v72/ da Hora (F11, sem linha de base)</a>. Valores em reais: fictícios, desta aula.",
       "exercicios": [
         {"id": "e1", "titulo": "1 · O orçamento da Horizonte", "min": "25 min",
          "texto": "Preencha o modelo com os números da Horizonte, linha por linha, marcando o que é medido e o que é estimado. Confira as três colunas pela fórmula. Rode o prompt do diretor financeiro cético e escreva três incertezas e a decisêo.",
@@ -165,9 +165,9 @@
       "tipo": "links",
       "titulo": "Para ir além",
       "links": [
-        {"t": "Laboratório Horizonte: o painel que começou junto com o agente (F11, empresa fictícia de estudo)", "href": "https://linnoff88-dev.github.io/ "icone": "grafico"},
-        {"t": "Gestêo de IA: o plano do curso (módulo 9, custos e ROI)", "href": "https://linnoff88-dev.github.io/ "icone": "lista"},
-        {"t": "Gestoria: administrar uma operaçêo híbrida de ponta a ponta", "href": "https://linnoff88-dev.github.io/ "icone": "camadas"}
+        {"t": "Laboratório Horizonte: o painel que começou junto com o agente (F11, empresa fictícia de estudo)", "href": "https://linnoff88-dev.github.io/arckhe-gestao-ia-recursos-v72/ "icone": "grafico"},
+        {"t": "Gestêo de IA: o plano do curso (módulo 9, custos e ROI)", "href": "https://linnoff88-dev.github.io/arckhe-gestao-ia-recursos-v72/ "icone": "lista"},
+        {"t": "Gestoria: administrar uma operaçêo híbrida de ponta a ponta", "href": "https://linnoff88-dev.github.io/arckhe-gestao-ia-recursos-v72/ "icone": "camadas"}
       ]
     }
   ]

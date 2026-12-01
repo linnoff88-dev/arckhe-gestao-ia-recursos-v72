@@ -75,7 +75,7 @@
       "tipo": "pratica",
       "titulo": "Prática",
       "sub": "Os contratos da Hora e a correçêo do F9 para treinar; uma ferramenta sua para valer.",
-      "fonte": "Peças do laboratório: <a href=\"https://linnoff88-dev.github.io/ de e-mail (F9)</a> e <a href=\"https://linnoff88-dev.github.io/ da Hora</a>.",
+      "fonte": "Peças do laboratório: <a href=\"https://linnoff88-dev.github.io/arckhe-gestao-ia-recursos-v72/ de e-mail (F9)</a> e <a href=\"https://linnoff88-dev.github.io/arckhe-gestao-ia-recursos-v72/ da Hora</a>.",
       "exercicios": [
         {"id": "e1", "titulo": "1 · Dois contratos e o F9", "min": "35 min",
          "texto": "Abra a configuraçêo da Hora e escreva os contratos de consultar_cliente e criar_pedido com o modelo. Depois abra o assistente de e-mail do laboratório, leia a configuraçêo e o registro das últimas ações, e escreva o contrato corrigido: o que fica, o que vira rascunho, o que sai do agente, e o que fazer com as quatro ações já registradas.",
@@ -126,9 +126,9 @@
       "tipo": "links",
       "titulo": "Para ir além",
       "links": [
-        {"t": "Laboratório Horizonte: o assistente de e-mail (F9, empresa fictícia de estudo)", "href": "https://linnoff88-dev.github.io/ "icone": "enviar"},
-        {"t": "Super-Agentes na prática: menor privilégio e identidade própria", "href": "https://linnoff88-dev.github.io/ "icone": "escudo"},
-        {"t": "Gestêo de IA: o plano do curso (módulo 5, ferramentas e integrações)", "href": "https://linnoff88-dev.github.io/ "icone": "lista"}
+        {"t": "Laboratório Horizonte: o assistente de e-mail (F9, empresa fictícia de estudo)", "href": "https://linnoff88-dev.github.io/arckhe-gestao-ia-recursos-v72/ "icone": "enviar"},
+        {"t": "Super-Agentes na prática: menor privilégio e identidade própria", "href": "https://linnoff88-dev.github.io/arckhe-gestao-ia-recursos-v72/ "icone": "escudo"},
+        {"t": "Gestêo de IA: o plano do curso (módulo 5, ferramentas e integrações)", "href": "https://linnoff88-dev.github.io/arckhe-gestao-ia-recursos-v72/ "icone": "lista"}
       ]
     }
   ]

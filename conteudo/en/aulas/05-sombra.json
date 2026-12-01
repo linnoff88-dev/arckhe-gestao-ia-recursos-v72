@@ -162,7 +162,7 @@
       "tipo": "pratica",
       "titulo": "Practice",
       "sub": "Horizonte's inventory to practice on; your team's for real.",
-      "fonte": "Lab pieces: <a href=\"https://linnoff88-dev.github.io/ inventory and internal survey (F12)</a> and <a href=\"https://linnoff88-dev.github.io/ summary (F10)</a>.",
+      "fonte": "Lab pieces: <a href=\"https://linnoff88-dev.github.io/arckhe-gestao-ia-recursos-v72/ inventory and internal survey (F12)</a> and <a href=\"https://linnoff88-dev.github.io/arckhe-gestao-ia-recursos-v72/ summary (F10)</a>.",
       "exercicios": [
         {
           "id": "e1",
@@ -260,17 +260,17 @@
       "links": [
         {
           "t": "Laboratório Horizonte: IT inventory and internal survey (F12, fictional study company)",
-          "href": "https://linnoff88-dev.github.io/
+          "href": "https://linnoff88-dev.github.io/arckhe-gestao-ia-recursos-v72/
           "icone": "lista"
         },
         {
           "t": "Laboratório Horizonte: the customer service summary (F10)",
-          "href": "https://linnoff88-dev.github.io/
+          "href": "https://linnoff88-dev.github.io/arckhe-gestao-ia-recursos-v72/
           "icone": "nuvem"
         },
         {
           "t": "Profissional 2030 Base: trusting what AI builds (LGPD and where the data goes)",
-          "href": "https://linnoff88-dev.github.io/
+          "href": "https://linnoff88-dev.github.io/arckhe-gestao-ia-recursos-v72/
           "icone": "escudo"
         }
       ]
