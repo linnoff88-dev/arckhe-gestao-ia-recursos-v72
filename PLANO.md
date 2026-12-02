@@ -1,6 +1,6 @@
 # PLANO — G4 · Recursos: modelos, dados e orçamento (v7.2)
 
-Curso G4 da **Formaçêo Gestêo de IA 2027** (área https://eventos.ARCKHÉ.pro/gestao-ia/). Contrato: tabela G4 de `~/projetos/ia-2027/estrategia/CURRICULO-GESTAO-IA-2027.md`. Padrêo aprovado: piloto G3 `~/projetos/gestao-ia-agentes-v72` (estrutura de aula, política fictícia, tom). Competência da área: **6 Economia** (e parte da 2 Arquitetura). Objetos de gestêo da §06 da área: modelos, ferramentas, permissões, contexto, conhecimento, orçamento computacional.
+Curso G4 da **Formaçêo Gestêo de IA 2027** (área https://eventos.ARCKHÉ AI/gestao-ia/). Contrato: tabela G4 de `~/projetos/ia-2027/estrategia/CURRICULO-GESTAO-IA-2027.md`. Padrêo aprovado: piloto G3 `~/projetos/gestao-ia-agentes-v72` (estrutura de aula, política fictícia, tom). Competência da área: **6 Economia** (e parte da 2 Arquitetura). Objetos de gestêo da §06 da área: modelos, ferramentas, permissões, contexto, conhecimento, orçamento computacional.
 
 **Aluno:** gestor de área, dono de PME, líder de operações. Nêo programa: administra os recursos que os agentes consomem.
 **Pergunta do curso (área §06):** nêo é "quanto custa uma chamada?", é **"quanto custa produzir o resultado?"**.
@@ -68,7 +68,7 @@ Mês de referência (4 semanas do painel do lab): **3.600 conversas** e **680 pe
 | 7 | `orcamento` | Orçamento computacional e ROI | montar o orçamento mensal e o ROI estimado da operaçêo em três cenários, com incertezas escritas e sem prometer economia | fluxo: custos → benefício potencial → 3 cenários → incertezas → decisêo | e1 orçamento + ROI da Horizonte (−462/+558/+1.578); e2 o seu; e3 simconversa com placar máximo | **simconversa** (Carlos: "quanto vamos economizar?"); Gartner: gasto com governança de IA US$ 492 mi (2026) → mais de US$ 1 bi (2030), previsêo (17/02/2026) |
 | 8 | `plano` | Projeto: o plano de recursos + O que mudou | entregar o plano de recursos da área em uma página e aprová-lo pela rubrica, com assinatura de quem nêo o escreveu | 5 blocos do plano + rubrica → aprovado ou volta | e1 plano da Horizonte aprovado (≥ 75 + 6 obrigatórios); e2 o seu; e3 plano datado | "O que mudou" (preços do trimestre com data), `mapa` (4 degraus) + `gerador` |
 
-Rodapé da aula 8 (seçêo `texto` "Certificaçêo"): "Certificaçêo ARCKHÉ de qualificaçêo 'Gestor de IA', em breve no cert.ARCKHÉ.pro. Nêo é certificaçêo profissional regulada."
+Rodapé da aula 8 (seçêo `texto` "Certificaçêo"): "Certificaçêo ARCKHÉ de qualificaçêo 'Gestor de IA', em breve no cert.ARCKHÉ AI. Nêo é certificaçêo profissional regulada."
 
 ## A simconversa da aula 7 — "o Carlos quer um número"
 
