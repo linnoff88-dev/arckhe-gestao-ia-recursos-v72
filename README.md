@@ -1,27 +1,31 @@
-[![arckhe-gestao-ia-recursos-v72 — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-gestao-ia-recursos-v72/)
-
 # arckhe-gestao-ia-recursos-v72 — ARCKHÉ AI
 
-Conteúdo do ecossistema **ARCKHÉ AI** publicado neste repositório.
+[![arckhe-gestao-ia-recursos-v72](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-gestao-ia-recursos-v72/)
 
-**URL:** https://linnoff88-dev.github.io/arckhe-gestao-ia-recursos-v72/
+**Conteúdo completo:** [https://linnoff88-dev.github.io/arckhe-gestao-ia-recursos-v72/](https://linnoff88-dev.github.io/arckhe-gestao-ia-recursos-v72/)
 
-## Estrutura
+## O que há neste repositório
 
-| Pasta | Conteúdo |
-|---|---|
-| `assets/` | Conteúdo publicado |
-| `aulas/` | Conteúdo publicado |
-| `conteudo/` | Conteúdo publicado |
-| `en/` | Conteúdo publicado |
-| `es/` | Conteúdo publicado |
-| `i18n/` | Conteúdo publicado |
+- `CLAUDE.md`
+- `PLANO.md`
+- `assets`
+- `aulas`
+- `conteudo`
+- `en`
+- `es`
+- `gerar.py`
+- `i18n`
+- `index.html`
+- `validar.py`
 
-## Navegação
+## Na mesma família (N7)
 
-- [Página publicada](https://linnoff88-dev.github.io/arckhe-gestao-ia-recursos-v72/)
-- [Repositório](https://github.com/linnoff88-dev/arckhe-gestao-ia-recursos-v72)
+Outros projetos do núcleo **N7** — 7PA / Governança e gestão de IA:
+
+- [controle-al6](https://linnoff88-dev.github.io/arckhe-controle-al6/guia/)
+- [decisao-que-sobrevive](https://linnoff88-dev.github.io/arckhe-decisao-que-sobrevive/guia/)
+- [gestoria](https://linnoff88-dev.github.io/arckhe-gestoria/guia/)
 
 ---
 
-ARCKHÉ AI · [linnoff88-dev/arckhe-gestao-ia-recursos-v72](https://github.com/linnoff88-dev/arckhe-gestao-ia-recursos-v72)
+ARCKHÉ AI · [arckhe-gestao-ia-recursos-v72](https://github.com/linnoff88-dev/arckhe-gestao-ia-recursos-v72)
